@@ -1,0 +1,60 @@
+
+/* =====================================
+   Students Page CSS
+===================================== */
+
+.students-container {
+    width: 90%;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.students-container h1 {
+    color: #0c60b4;
+    margin-bottom: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+th {
+    background: #007BFF;
+    color: white;
+    padding: 15px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:nth-child(even) {
+    background: #f8f9fa;
+}
+
+tr:hover {
+    background: #eaf4ff;
+}
+
+table,
+th,
+td {
+    border: none;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
