@@ -1,23 +1,183 @@
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
-    text-align: center;
-    margin-top: 100px;
+/* Google Font */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
 }
 
-h1 {
-    color: #0c60b4;
+body{
+
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(135deg,#3B82F6,#6366F1,#9333EA);
+
+    overflow:hidden;
 }
 
-.btn {
-    display: inline-block;
-    padding: 10px 20px;
-    background-color: #007BFF;
-    color: white;
-    text-decoration: none;
-    border-radius: 5px;
+/* Glass Card */
+
+.glass-container{
+
+    width:700px;
+    max-width:90%;
+
+    padding:60px 50px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,0.12);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    border-radius:25px;
+
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+
+    box-shadow:0 8px 32px rgba(0,0,0,0.25);
+
+    animation:fadeIn 0.8s ease;
 }
 
-.btn:hover {
-    background-color: #0056b3;
+/* Heading */
+
+.welcome{
+
+    color:#E5E7EB;
+
+    letter-spacing:4px;
+
+    margin-bottom:15px;
+
+    font-weight:500;
+}
+
+h1{
+
+    color:white;
+
+    font-size:42px;
+
+    margin-bottom:20px;
+}
+
+p{
+
+    color:#F3F4F6;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    margin-bottom:45px;
+}
+
+/* Buttons */
+
+.button-group{
+
+    display:flex;
+    justify-content:center;
+    gap:20px;
+
+    flex-wrap:wrap;
+}
+
+.btn{
+
+    padding:14px 35px;
+
+    text-decoration:none;
+
+    color:white;
+
+    border-radius:50px;
+
+    background:rgba(255,255,255,0.18);
+
+    border:1px solid rgba(255,255,255,0.35);
+
+    backdrop-filter:blur(10px);
+
+    transition:0.3s;
+
+    font-weight:600;
+}
+
+.btn:hover{
+
+    transform:translateY(-5px);
+
+    background:white;
+
+    color:#2563EB;
+
+    box-shadow:0 12px 30px rgba(0,0,0,0.25);
+}
+
+.secondary{
+
+    background:rgba(255,255,255,0.08);
+}
+
+/* Animation */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .glass-container{
+
+        padding:40px 25px;
+
+    }
+
+    h1{
+
+        font-size:32px;
+
+    }
+
+    p{
+
+        font-size:16px;
+
+    }
+
+    .button-group{
+
+        flex-direction:column;
+    }
+
+    .btn{
+
+        width:100%;
+    }
+
 }

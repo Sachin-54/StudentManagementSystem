@@ -50,19 +50,37 @@ def add_student():
 @app.route("/students")
 def display_students():
 
+    search = request.args.get("search", "")
+
     connection = get_connection()
     cursor = connection.cursor()
 
-    query = "SELECT * FROM students;"
+    if search:
+        query = """
+        SELECT * FROM students
+        WHERE name LIKE %s
+           OR email LIKE %s
+           OR phone LIKE %s;
+        """
 
-    cursor.execute(query)
+        value = f"%{search}%"
+
+        cursor.execute(query, (value, value, value))
+
+    else:
+        query = "SELECT * FROM students;"
+        cursor.execute(query)
 
     students = cursor.fetchall()
 
     cursor.close()
     connection.close()
 
-    return render_template("students.html",students=students)
+    return render_template(
+        "students.html",
+        students=students,
+        search=search
+    )
 
 @app.route("/edit_student/<int:id>", methods=["GET", "POST"])
 def edit_student(id):

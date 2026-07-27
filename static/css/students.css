@@ -1,90 +1,414 @@
+/* ==================================================
+   Google Font
+================================================== */
 
-/* =====================================
-   Students Page CSS
-===================================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
 
-.students-container {
-    width: 90%;
-    margin: 40px auto;
-    text-align: center;
+/* ==================================================
+   Global
+================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
 }
 
-.students-container h1 {
-    color: #0c60b4;
-    margin-bottom: 30px;
+body{
+
+    min-height:100vh;
+
+    background:linear-gradient(135deg,#3B82F6,#6366F1,#9333EA);
+
+    padding:40px 20px;
 }
 
-table {
-    width: 100%;
-    border-collapse: collapse;
-    background: white;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+.page{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
 }
 
-th {
-    background: #007BFF;
-    color: white;
-    padding: 15px;
+/* ==================================================
+   Glass Container
+================================================== */
+
+.container{
+
+    width:95%;
+    max-width:1400px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.20);
+
+    border-radius:25px;
+
+    padding:35px;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.25);
+
+    animation:fadeIn .8s ease;
 }
 
-td {
-    padding: 12px;
-    border-bottom: 1px solid #ddd;
+/* ==================================================
+   Heading
+================================================== */
+
+.subtitle{
+
+    text-align:center;
+
+    color:#E5E7EB;
+
+    letter-spacing:4px;
+
+    font-size:14px;
+
+    margin-bottom:10px;
 }
 
-tr:nth-child(even) {
-    background: #f8f9fa;
+h1{
+
+    text-align:center;
+
+    color:white;
+
+    margin-bottom:30px;
+
+    font-size:40px;
 }
 
-tr:hover {
-    background: #eaf4ff;
+/* ==================================================
+   Search
+================================================== */
+
+.search-form{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    margin-bottom:30px;
+
+    flex-wrap:wrap;
 }
 
-table,
-th,
-td {
-    border: none;
+.search-form input{
+
+    width:420px;
+    max-width:100%;
+
+    padding:14px 20px;
+
+    border-radius:50px;
+
+    border:1px solid rgba(255,255,255,.25);
+
+    background:rgba(255,255,255,.18);
+
+    color:white;
+
+    font-size:15px;
+
+    transition:.3s;
 }
 
-.btn {
-    display: inline-block;
-    padding: 10px 20px;
-    background-color: #007BFF;
-    color: white;
-    text-decoration: none;
-    border-radius: 5px;
+.search-form input::placeholder{
+
+    color:#E5E7EB;
 }
 
-.btn:hover {
-    background-color: #0056b3;
+.search-form input:focus{
+
+    outline:none;
+
+    background:rgba(255,255,255,.28);
+
+    box-shadow:0 0 15px rgba(255,255,255,.35);
 }
 
-/* Action Buttons */
+.search-form button{
+
+    padding:14px 28px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:white;
+
+    color:#2563EB;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.search-form button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.25);
+}
+
+/* ==================================================
+   Table
+================================================== */
+
+.table-container{
+
+    overflow-x:auto;
+
+    border-radius:18px;
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    overflow:hidden;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.10);
+}
+
+thead{
+
+    position:sticky;
+
+    top:0;
+}
+
+th{
+
+    padding:18px;
+
+    background:rgba(255,255,255,.22);
+
+    color:white;
+
+    font-weight:600;
+
+    backdrop-filter:blur(10px);
+
+    border-bottom:1px solid rgba(255,255,255,.20);
+}
+
+td{
+
+    padding:16px;
+
+    text-align:center;
+
+    color:white;
+
+    border-bottom:1px solid rgba(255,255,255,.10);
+}
+
+tbody tr{
+
+    transition:.3s;
+}
+
+tbody tr:hover{
+
+    background:rgba(255,255,255,.10);
+
+    transform:scale(1.01);
+}
+
+/* ==================================================
+   Buttons
+================================================== */
+
+.actions{
+
+    white-space:nowrap;
+}
 
 .edit-btn,
-.delete-btn {
-    display: inline-block;
-    text-decoration: none;
-    padding: 8px 14px;
-    border-radius: 6px;
-    font-size: 14px;
-    font-weight: bold;
-    color: white;
-    margin-right: 8px;
+.delete-btn{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    padding:10px 18px;
+
+    border-radius:30px;
+
+    color:white;
+
+    font-size:14px;
+
+    font-weight:500;
+
+    transition:.3s;
+
+    margin:3px;
 }
 
-.edit-btn {
-    background-color: #3498db;
+.edit-btn{
+
+    background:#22C55E;
 }
 
-.edit-btn:hover {
-    background-color: #2980b9;
+.edit-btn:hover{
+
+    background:#16A34A;
+
+    transform:translateY(-3px);
 }
 
-.delete-btn {
-    background-color: #e74c3c;
+.delete-btn{
+
+    background:#EF4444;
 }
 
-.delete-btn:hover {
-    background-color: #c0392b;
+.delete-btn:hover{
+
+    background:#DC2626;
+
+    transform:translateY(-3px);
+}
+
+/* ==================================================
+   Home Button
+================================================== */
+
+.home-btn{
+
+    display:block;
+
+    width:220px;
+
+    margin:35px auto 0;
+
+    text-align:center;
+
+    text-decoration:none;
+
+    padding:15px;
+
+    border-radius:50px;
+
+    background:white;
+
+    color:#2563EB;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.home-btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 12px 25px rgba(0,0,0,.25);
+}
+
+/* ==================================================
+   Scrollbar
+================================================== */
+
+::-webkit-scrollbar{
+
+    height:10px;
+    width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:rgba(255,255,255,.35);
+
+    border-radius:20px;
+}
+
+/* ==================================================
+   Animation
+================================================== */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(25px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+    }
+
+}
+
+/* ==================================================
+   Responsive
+================================================== */
+
+@media(max-width:900px){
+
+    .container{
+
+        padding:20px;
+    }
+
+    h1{
+
+        font-size:30px;
+    }
+
+    .search-form{
+
+        flex-direction:column;
+
+        align-items:center;
+    }
+
+    .search-form input{
+
+        width:100%;
+    }
+
+    .search-form button{
+
+        width:220px;
+    }
+
+    th,
+    td{
+
+        padding:12px;
+
+        font-size:14px;
+    }
+
+    .edit-btn,
+    .delete-btn{
+
+        display:block;
+
+        margin:6px auto;
+    }
+
 }
