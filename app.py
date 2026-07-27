@@ -114,5 +114,22 @@ def edit_student(id):
 
     return render_template("edit_student.html", student=student)
 
+@app.route("/delete_student/<int:id>")
+def delete_student(id):
+
+    connection = get_connection()
+    cursor = connection.cursor()
+
+    query = "DELETE FROM students WHERE id = %s"
+
+    cursor.execute(query, (id,))
+
+    connection.commit()
+
+    cursor.close()
+    connection.close()
+
+    return redirect(url_for("display_students"))
+
 if __name__ == "__main__":
     app.run(debug=True)
