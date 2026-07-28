@@ -16,6 +16,16 @@
 
     <div class="container">
 
+        {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+        {% for category, message in messages %}
+        <div class="flash {{ category }}">
+            {{ message }}
+        </div>
+        {% endfor %}
+        {% endif %}
+        {% endwith %}
+
         <h4 class="subtitle">STUDENT MANAGEMENT SYSTEM</h4>
 
         <h2>Add New Student</h2>
@@ -28,10 +38,7 @@
 
                     <label>Name</label>
 
-                    <input
-                        type="text"
-                        name="name"
-                        placeholder="Enter full name">
+                    <input type="text" name="name" placeholder="Enter full name" required minlength="3" maxlength="50">
 
                 </div>
 
@@ -39,10 +46,7 @@
 
                     <label>Age</label>
 
-                    <input
-                        type="number"
-                        name="age"
-                        placeholder="Enter age">
+                    <input type="number" name="age" placeholder="Enter age" required min="1" max="100">
 
                 </div>
 
@@ -64,10 +68,7 @@
 
                     <label>Department</label>
 
-                    <input
-                        type="text"
-                        name="department"
-                        placeholder="Enter department">
+                    <input type="text" name="department" placeholder="Enter department">
 
                 </div>
 
@@ -75,10 +76,7 @@
 
                     <label>Email</label>
 
-                    <input
-                        type="email"
-                        name="email"
-                        placeholder="Enter email address">
+                    <input type="email" name="email" placeholder="Enter email address" required maxlength="100">
 
                 </div>
 
@@ -86,10 +84,8 @@
 
                     <label>Phone Number</label>
 
-                    <input
-                        type="tel"
-                        name="phone"
-                        placeholder="Enter phone number">
+                    <input type="tel" name="phone" placeholder="Enter phone number" required pattern="[0-9]{10}"
+                        maxlength="10" title="Please enter a valid 10-digit phone number">
 
                 </div>
 
