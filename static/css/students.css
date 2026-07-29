@@ -8,356 +8,359 @@
    Global
 ================================================== */
 
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:'Poppins',sans-serif;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
 }
 
-body{
+body {
 
-    min-height:100vh;
+    min-height: 100vh;
 
-    background:linear-gradient(135deg,#3B82F6,#6366F1,#9333EA);
+    background-image: linear-gradient(to right bottom, #eebbd5, #bd92b2, #8d6c90, #5d486f, #2f284e);
 
-    padding:40px 20px;
+    padding: 40px 20px;
 }
 
-.page{
+.page {
 
-    display:flex;
+    display: flex;
 
-    justify-content:center;
+    justify-content: center;
 
-    align-items:center;
+    align-items: center;
 }
 
 /* ==================================================
    Glass Container
 ================================================== */
 
-.container{
+.container {
 
-    width:95%;
-    max-width:1400px;
+    width: 95%;
+    max-width: 1400px;
 
-    background:rgba(255,255,255,.12);
+    background: rgba(255, 255, 255, .12);
 
-    backdrop-filter:blur(18px);
-    -webkit-backdrop-filter:blur(18px);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
 
-    border:1px solid rgba(255,255,255,.20);
+    border: 1px solid rgba(255, 255, 255, .20);
 
-    border-radius:25px;
+    border-radius: 25px;
 
-    padding:35px;
+    padding: 35px;
 
-    box-shadow:0 12px 35px rgba(0,0,0,.25);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, .25);
 
-    animation:fadeIn .8s ease;
+    animation: fadeIn .8s ease;
 }
 
 /* ==================================================
    Heading
 ================================================== */
 
-.subtitle{
+.subtitle {
 
-    text-align:center;
+    text-align: center;
 
-    color:#E5E7EB;
+    color: #E5E7EB;
 
-    letter-spacing:4px;
+    letter-spacing: 4px;
 
-    font-size:14px;
+    font-size: 14px;
 
-    margin-bottom:10px;
+    margin-bottom: 10px;
 }
 
-h1{
+h1 {
 
-    text-align:center;
+    text-align: center;
 
-    color:white;
+    color: white;
 
-    margin-bottom:30px;
+    margin-bottom: 30px;
 
-    font-size:40px;
+    font-size: 40px;
 }
 
 /* ==================================================
    Search
 ================================================== */
 
-.search-form{
+.search-form {
 
-    display:flex;
+    display: flex;
 
-    justify-content:center;
+    justify-content: center;
 
-    gap:15px;
+    gap: 15px;
 
-    margin-bottom:30px;
+    margin-bottom: 30px;
 
-    flex-wrap:wrap;
+    flex-wrap: wrap;
 }
 
-.search-form input{
+.search-form input {
 
-    width:420px;
-    max-width:100%;
+    width: 420px;
+    max-width: 100%;
 
-    padding:14px 20px;
+    padding: 14px 20px;
 
-    border-radius:50px;
+    border-radius: 50px;
 
-    border:1px solid rgba(255,255,255,.25);
+    border: 1px solid rgba(255, 255, 255, .25);
 
-    background:rgba(255,255,255,.18);
+    background: rgba(255, 255, 255, .18);
 
-    color:white;
+    color: white;
 
-    font-size:15px;
+    font-size: 15px;
 
-    transition:.3s;
+    transition: .3s;
 }
 
-.search-form input::placeholder{
+.search-form input::placeholder {
 
-    color:#E5E7EB;
+    color: #E5E7EB;
 }
 
-.search-form input:focus{
+.search-form input:focus {
 
-    outline:none;
+    outline: none;
 
-    background:rgba(255,255,255,.28);
+    background: rgba(255, 255, 255, .28);
 
-    box-shadow:0 0 15px rgba(255,255,255,.35);
+    box-shadow: 0 0 15px rgba(255, 255, 255, .35);
 }
 
-.search-form button{
+.search-form button {
 
-    padding:14px 28px;
+    padding: 14px 28px;
 
-    border:none;
+    border: none;
 
-    border-radius:50px;
+    border-radius: 50px;
 
-    background:white;
+    background: white;
 
-    color:#2563EB;
+    color: #2563EB;
 
-    font-weight:600;
+    font-weight: 600;
 
-    cursor:pointer;
+    cursor: pointer;
 
-    transition:.3s;
+    transition: .3s;
 }
 
-.search-form button:hover{
+.search-form button:hover {
 
-    transform:translateY(-3px);
+    transform: translateY(-3px);
 
-    box-shadow:0 10px 20px rgba(0,0,0,.25);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, .25);
 }
 
 /* ==================================================
    Table
 ================================================== */
 
-.table-container{
+.table-container {
 
-    overflow-x:auto;
+    overflow-x: auto;
 
-    border-radius:18px;
+    border-radius: 18px;
 }
 
-table{
+table {
 
-    width:100%;
+    width: 100%;
 
-    border-collapse:collapse;
+    border-collapse: separate;
 
-    overflow:hidden;
+    border-spacing: 0;
 
-    border-radius:18px;
+    overflow: hidden;
 
-    background:rgba(255,255,255,.10);
+    border-radius: 18px;
+
+    background: rgba(255, 255, 255, .10);
 }
 
-thead{
 
-    position:sticky;
+thead {
 
-    top:0;
+    position: sticky;
+
+    top: 0;
 }
 
-th{
+th {
 
-    padding:18px;
+    padding: 18px;
 
-    background:rgba(255,255,255,.22);
+    background: rgba(255, 255, 255, .22);
 
-    color:white;
+    color: white;
 
-    font-weight:600;
+    font-weight: 600;
 
-    backdrop-filter:blur(10px);
+    backdrop-filter: blur(5px);
 
-    border-bottom:1px solid rgba(255,255,255,.20);
+    border-bottom: 1px solid rgba(255, 255, 255, .20);
 }
 
-td{
+td {
 
-    padding:16px;
+    padding: 16px;
 
-    text-align:center;
+    text-align: center;
 
-    color:white;
+    color: white;
 
-    border-bottom:1px solid rgba(255,255,255,.10);
+    border-bottom: 1px solid rgba(255, 255, 255, .10);
 }
 
-tbody tr{
+tbody tr {
 
-    transition:.3s;
+    transition: .3s;
 }
 
-tbody tr:hover{
+tbody tr:hover {
 
-    background:rgba(255,255,255,.10);
+    background: rgba(255, 255, 255, .10);
 
-    transform:scale(1.01);
+    transform: scale(1.01);
 }
 
 /* ==================================================
    Buttons
 ================================================== */
 
-.actions{
+.actions {
 
-    white-space:nowrap;
+    white-space: nowrap;
 }
 
 .edit-btn,
-.delete-btn{
+.delete-btn {
 
-    display:inline-block;
+    display: inline-block;
 
-    text-decoration:none;
+    text-decoration: none;
 
-    padding:10px 18px;
+    padding: 10px 18px;
 
-    border-radius:30px;
+    border-radius: 30px;
 
-    color:white;
+    color: white;
 
-    font-size:14px;
+    font-size: 14px;
 
-    font-weight:500;
+    font-weight: 500;
 
-    transition:.3s;
+    transition: .3s;
 
-    margin:3px;
+    margin: 3px;
 }
 
-.edit-btn{
+.edit-btn {
 
-    background:#22C55E;
+    background: #22C55E;
 }
 
-.edit-btn:hover{
+.edit-btn:hover {
 
-    background:#16A34A;
+    background: #16A34A;
 
-    transform:translateY(-3px);
+    transform: translateY(-3px);
 }
 
-.delete-btn{
+.delete-btn {
 
-    background:#EF4444;
+    background: #EF4444;
 }
 
-.delete-btn:hover{
+.delete-btn:hover {
 
-    background:#DC2626;
+    background: #DC2626;
 
-    transform:translateY(-3px);
+    transform: translateY(-3px);
 }
 
 /* ==================================================
    Home Button
 ================================================== */
 
-.home-btn{
+.home-btn {
 
-    display:block;
+    display: block;
 
-    width:220px;
+    width: 220px;
 
-    margin:35px auto 0;
+    margin: 35px auto 0;
 
-    text-align:center;
+    text-align: center;
 
-    text-decoration:none;
+    text-decoration: none;
 
-    padding:15px;
+    padding: 15px;
 
-    border-radius:50px;
+    border-radius: 50px;
 
-    background:white;
+    background: white;
 
-    color:#2563EB;
+    color: #2563EB;
 
-    font-weight:600;
+    font-weight: 600;
 
-    transition:.3s;
+    transition: .3s;
 }
 
-.home-btn:hover{
+.home-btn:hover {
 
-    transform:translateY(-4px);
+    transform: translateY(-4px);
 
-    box-shadow:0 12px 25px rgba(0,0,0,.25);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, .25);
 }
 
 /* ==================================================
    Scrollbar
 ================================================== */
 
-::-webkit-scrollbar{
+::-webkit-scrollbar {
 
-    height:10px;
-    width:10px;
+    height: 10px;
+    width: 10px;
 }
 
-::-webkit-scrollbar-thumb{
+::-webkit-scrollbar-thumb {
 
-    background:rgba(255,255,255,.35);
+    background: rgba(255, 255, 255, .35);
 
-    border-radius:20px;
+    border-radius: 20px;
 }
 
 /* ==================================================
    Animation
 ================================================== */
 
-@keyframes fadeIn{
+@keyframes fadeIn {
 
-    from{
+    from {
 
-        opacity:0;
+        opacity: 0;
 
-        transform:translateY(25px);
+        transform: translateY(25px);
     }
 
-    to{
+    to {
 
-        opacity:1;
+        opacity: 1;
 
-        transform:translateY(0);
+        transform: translateY(0);
     }
 
 }
@@ -366,71 +369,71 @@ tbody tr:hover{
    Responsive
 ================================================== */
 
-@media(max-width:900px){
+@media(max-width:900px) {
 
-    .container{
+    .container {
 
-        padding:20px;
+        padding: 20px;
     }
 
-    h1{
+    h1 {
 
-        font-size:30px;
+        font-size: 30px;
     }
 
-    .search-form{
+    .search-form {
 
-        flex-direction:column;
+        flex-direction: column;
 
-        align-items:center;
+        align-items: center;
     }
 
-    .search-form input{
+    .search-form input {
 
-        width:100%;
+        width: 100%;
     }
 
-    .search-form button{
+    .search-form button {
 
-        width:220px;
+        width: 220px;
     }
 
     th,
-    td{
+    td {
 
-        padding:12px;
+        padding: 12px;
 
-        font-size:14px;
+        font-size: 14px;
     }
 
     .edit-btn,
-    .delete-btn{
+    .delete-btn {
 
-        display:block;
+        display: block;
 
-        margin:6px auto;
+        margin: 6px auto;
     }
 
 }
 
-.flash{
-    width:100%;
-    padding:12px;
-    margin-bottom:20px;
-    border-radius:8px;
-    text-align:center;
-    font-weight:600;
-    box-sizing:border-box;
+.flash {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 600;
+    box-sizing: border-box;
 }
 
-.success{
-    background:#d4edda;
-    color:#155724;
-    border:1px solid #c3e6cb;
+.success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
 }
 
-.danger{
-    background:#f8d7da;
-    color:#721c24;
-    border:1px solid #f5c6cb;
+.danger {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
 }

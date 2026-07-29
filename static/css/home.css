@@ -17,7 +17,7 @@ body{
     justify-content:center;
     align-items:center;
 
-    background:linear-gradient(135deg,#3B82F6,#6366F1,#9333EA);
+    background-image: linear-gradient(to right bottom, #eebbd5, #bd92b2, #8d6c90, #5d486f, #2f284e);
 
     overflow:hidden;
 }
